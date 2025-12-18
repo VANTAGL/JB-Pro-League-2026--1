@@ -35,7 +35,7 @@
 - Invitations will be **withdrawn** if players are lost due to **Valve sanctions** or confirmed **cheating bans** issued by recognized anti-cheat providers (including **Akros** and **FACEIT**).
 - **Open Qualifier:** No Open Qualifier for this edition
 - **Tournament stages:** All stages are **online**
-- **Rulebook:** [`JB Pro League 2026 #1 Rulebook`](./JB-Pro-League-2026-%231-Rulebook.pdf)
+- **Rulebook:** [`JB Pro League 2026 #1 Rulebook`](./JB-Pro-League-2026-1-Rulebook.pdf)
 
 ---
 
